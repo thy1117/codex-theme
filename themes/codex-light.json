@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "base": "light",
+  "tokens": {
+    "--background": "#ffffff",
+    "--foreground": "#171717",
+    "--card": "#ffffff",
+    "--card-foreground": "#171717",
+    "--popover": "#ffffff",
+    "--popover-foreground": "#171717",
+    "--primary": "#171717",
+    "--primary-foreground": "#ffffff",
+    "--secondary": "#f4f4f5",
+    "--secondary-foreground": "#171717",
+    "--muted": "#f4f4f5",
+    "--muted-foreground": "#6e6e80",
+    "--accent": "#ececef",
+    "--accent-foreground": "#171717",
+    "--border": "#e5e5e5",
+    "--input": "#e5e5e5",
+    "--ring": "#a3a3a3",
+    "--sidebar": "#f9f9f9",
+    "--sidebar-foreground": "#262626",
+    "--sidebar-primary": "#171717",
+    "--sidebar-primary-foreground": "#ffffff",
+    "--sidebar-accent": "#ececef",
+    "--sidebar-accent-foreground": "#171717",
+    "--sidebar-border": "#e8e8e8",
+    "--sidebar-ring": "#a3a3a3"
+  },
+  "tokenColors": [
+    {
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": {
+        "foreground": "#8e8ea0",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": ["keyword", "storage", "storage.type", "keyword.control"],
+      "settings": {
+        "foreground": "#7c3aed"
+      }
+    },
+    {
+      "scope": ["string", "string.quoted", "string.template"],
+      "settings": {
+        "foreground": "#15803d"
+      }
+    },
+    {
+      "scope": ["constant.numeric", "constant.language", "constant.character"],
+      "settings": {
+        "foreground": "#b45309"
+      }
+    },
+    {
+      "scope": ["entity.name.function", "support.function"],
+      "settings": {
+        "foreground": "#1d4ed8"
+      }
+    },
+    {
+      "scope": ["entity.name.type", "entity.name.class", "support.type", "support.class"],
+      "settings": {
+        "foreground": "#0369a1"
+      }
+    },
+    {
+      "scope": ["variable", "variable.parameter", "meta.object-literal.key"],
+      "settings": {
+        "foreground": "#171717"
+      }
+    },
+    {
+      "scope": ["entity.name.tag", "punctuation.definition.tag"],
+      "settings": {
+        "foreground": "#b91c1c"
+      }
+    },
+    {
+      "scope": ["entity.other.attribute-name"],
+      "settings": {
+        "foreground": "#b45309"
+      }
+    }
+  ]
+}

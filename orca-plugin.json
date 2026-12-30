@@ -1,0 +1,65 @@
+{
+  "manifestVersion": 2,
+  "id": "codex-theme",
+  "name": "Codex Theme & Geist Fonts",
+  "version": "0.1.0",
+  "description": "Codex Desktop App style light and dark app themes, matching terminal palettes, and bundled Geist Sans & Geist Mono fonts for Orca.",
+  "author": {
+    "name": "thy1117",
+    "url": "https://github.com/thy1117"
+  },
+  "repository": "https://github.com/thy1117/codex-theme",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.253"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "codex-dark",
+        "title": "Codex Dark",
+        "path": "themes/codex-dark.json"
+      },
+      {
+        "id": "codex-light",
+        "title": "Codex Light",
+        "path": "themes/codex-light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "codex-dark-terminal",
+        "title": "Codex Dark",
+        "path": "terminal/codex-dark.json"
+      },
+      {
+        "id": "codex-light-terminal",
+        "title": "Codex Light",
+        "path": "terminal/codex-light.json"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Geist Sans",
+        "faces": [
+          {
+            "path": "fonts/Geist-Variable.woff2",
+            "weight": "100 900",
+            "style": "normal"
+          }
+        ]
+      },
+      {
+        "family": "Geist Mono",
+        "faces": [
+          {
+            "path": "fonts/GeistMono-Variable.woff2",
+            "weight": "100 900",
+            "style": "normal"
+          }
+        ]
+      }
+    ]
+  }
+}
